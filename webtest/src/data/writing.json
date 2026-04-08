@@ -1,0 +1,791 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "title": "Should Students Use AI Tools?",
+      "prompt": "Discuss advantages and risks of using AI tools in study.",
+      "outline": "In recent years, AI tools have become common among students. On the one hand, ... On the other hand, ... In my opinion, ..."
+    },
+    {
+      "id": 2,
+      "title": "Public Transportation",
+      "prompt": "Explain why public transportation matters for modern cities.",
+      "outline": "Public transportation plays a crucial role in urban life. First, ... Second, ... Therefore, ..."
+    },
+    {
+      "id": 3,
+      "title": "Artificial Intelligence in Learning — Should it be encouraged?",
+      "prompt": "Write an essay about artificial intelligence in learning: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why artificial intelligence in learning has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 4,
+      "title": "Artificial Intelligence in Learning — What are its major benefits?",
+      "prompt": "Write an essay about artificial intelligence in learning: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why artificial intelligence in learning has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 5,
+      "title": "Artificial Intelligence in Learning — What problems may arise?",
+      "prompt": "Write an essay about artificial intelligence in learning: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why artificial intelligence in learning has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 6,
+      "title": "Artificial Intelligence in Learning — How can students respond wisely?",
+      "prompt": "Write an essay about artificial intelligence in learning: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why artificial intelligence in learning has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 7,
+      "title": "Public Transportation and Green Cities — Should it be encouraged?",
+      "prompt": "Write an essay about public transportation and green cities: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why public transportation and green cities has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 8,
+      "title": "Public Transportation and Green Cities — What are its major benefits?",
+      "prompt": "Write an essay about public transportation and green cities: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why public transportation and green cities has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 9,
+      "title": "Public Transportation and Green Cities — What problems may arise?",
+      "prompt": "Write an essay about public transportation and green cities: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why public transportation and green cities has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 10,
+      "title": "Public Transportation and Green Cities — How can students respond wisely?",
+      "prompt": "Write an essay about public transportation and green cities: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why public transportation and green cities has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 11,
+      "title": "Online and Offline Communication — Should it be encouraged?",
+      "prompt": "Write an essay about online and offline communication: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why online and offline communication has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 12,
+      "title": "Online and Offline Communication — What are its major benefits?",
+      "prompt": "Write an essay about online and offline communication: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why online and offline communication has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 13,
+      "title": "Online and Offline Communication — What problems may arise?",
+      "prompt": "Write an essay about online and offline communication: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why online and offline communication has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 14,
+      "title": "Online and Offline Communication — How can students respond wisely?",
+      "prompt": "Write an essay about online and offline communication: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why online and offline communication has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 15,
+      "title": "Healthy Lifestyle on Campus — Should it be encouraged?",
+      "prompt": "Write an essay about healthy lifestyle on campus: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why healthy lifestyle on campus has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 16,
+      "title": "Healthy Lifestyle on Campus — What are its major benefits?",
+      "prompt": "Write an essay about healthy lifestyle on campus: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why healthy lifestyle on campus has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 17,
+      "title": "Healthy Lifestyle on Campus — What problems may arise?",
+      "prompt": "Write an essay about healthy lifestyle on campus: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why healthy lifestyle on campus has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 18,
+      "title": "Healthy Lifestyle on Campus — How can students respond wisely?",
+      "prompt": "Write an essay about healthy lifestyle on campus: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why healthy lifestyle on campus has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 19,
+      "title": "Volunteer Service and Social Responsibility — Should it be encouraged?",
+      "prompt": "Write an essay about volunteer service and social responsibility: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why volunteer service and social responsibility has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 20,
+      "title": "Volunteer Service and Social Responsibility — What are its major benefits?",
+      "prompt": "Write an essay about volunteer service and social responsibility: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why volunteer service and social responsibility has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 21,
+      "title": "Volunteer Service and Social Responsibility — What problems may arise?",
+      "prompt": "Write an essay about volunteer service and social responsibility: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why volunteer service and social responsibility has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 22,
+      "title": "Volunteer Service and Social Responsibility — How can students respond wisely?",
+      "prompt": "Write an essay about volunteer service and social responsibility: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why volunteer service and social responsibility has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 23,
+      "title": "Part-time Jobs for College Students — Should it be encouraged?",
+      "prompt": "Write an essay about part-time jobs for college students: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why part-time jobs for college students has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 24,
+      "title": "Part-time Jobs for College Students — What are its major benefits?",
+      "prompt": "Write an essay about part-time jobs for college students: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why part-time jobs for college students has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 25,
+      "title": "Part-time Jobs for College Students — What problems may arise?",
+      "prompt": "Write an essay about part-time jobs for college students: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why part-time jobs for college students has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 26,
+      "title": "Part-time Jobs for College Students — How can students respond wisely?",
+      "prompt": "Write an essay about part-time jobs for college students: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why part-time jobs for college students has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 27,
+      "title": "Reading Habits in the Digital Age — Should it be encouraged?",
+      "prompt": "Write an essay about reading habits in the digital age: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why reading habits in the digital age has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 28,
+      "title": "Reading Habits in the Digital Age — What are its major benefits?",
+      "prompt": "Write an essay about reading habits in the digital age: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why reading habits in the digital age has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 29,
+      "title": "Reading Habits in the Digital Age — What problems may arise?",
+      "prompt": "Write an essay about reading habits in the digital age: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why reading habits in the digital age has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 30,
+      "title": "Reading Habits in the Digital Age — How can students respond wisely?",
+      "prompt": "Write an essay about reading habits in the digital age: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why reading habits in the digital age has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 31,
+      "title": "Environmental Protection in Daily Life — Should it be encouraged?",
+      "prompt": "Write an essay about environmental protection in daily life: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why environmental protection in daily life has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 32,
+      "title": "Environmental Protection in Daily Life — What are its major benefits?",
+      "prompt": "Write an essay about environmental protection in daily life: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why environmental protection in daily life has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 33,
+      "title": "Environmental Protection in Daily Life — What problems may arise?",
+      "prompt": "Write an essay about environmental protection in daily life: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why environmental protection in daily life has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 34,
+      "title": "Environmental Protection in Daily Life — How can students respond wisely?",
+      "prompt": "Write an essay about environmental protection in daily life: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why environmental protection in daily life has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 35,
+      "title": "Internships and Career Planning — Should it be encouraged?",
+      "prompt": "Write an essay about internships and career planning: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why internships and career planning has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 36,
+      "title": "Internships and Career Planning — What are its major benefits?",
+      "prompt": "Write an essay about internships and career planning: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why internships and career planning has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 37,
+      "title": "Internships and Career Planning — What problems may arise?",
+      "prompt": "Write an essay about internships and career planning: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why internships and career planning has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 38,
+      "title": "Internships and Career Planning — How can students respond wisely?",
+      "prompt": "Write an essay about internships and career planning: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why internships and career planning has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 39,
+      "title": "College Clubs and Personal Growth — Should it be encouraged?",
+      "prompt": "Write an essay about college clubs and personal growth: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why college clubs and personal growth has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 40,
+      "title": "College Clubs and Personal Growth — What are its major benefits?",
+      "prompt": "Write an essay about college clubs and personal growth: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why college clubs and personal growth has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 41,
+      "title": "College Clubs and Personal Growth — What problems may arise?",
+      "prompt": "Write an essay about college clubs and personal growth: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why college clubs and personal growth has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 42,
+      "title": "College Clubs and Personal Growth — How can students respond wisely?",
+      "prompt": "Write an essay about college clubs and personal growth: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why college clubs and personal growth has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 43,
+      "title": "Balancing Efficiency and Rest — Should it be encouraged?",
+      "prompt": "Write an essay about balancing efficiency and rest: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why balancing efficiency and rest has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 44,
+      "title": "Balancing Efficiency and Rest — What are its major benefits?",
+      "prompt": "Write an essay about balancing efficiency and rest: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why balancing efficiency and rest has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 45,
+      "title": "Balancing Efficiency and Rest — What problems may arise?",
+      "prompt": "Write an essay about balancing efficiency and rest: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why balancing efficiency and rest has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 46,
+      "title": "Balancing Efficiency and Rest — How can students respond wisely?",
+      "prompt": "Write an essay about balancing efficiency and rest: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why balancing efficiency and rest has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 47,
+      "title": "The Value of Teamwork — Should it be encouraged?",
+      "prompt": "Write an essay about the value of teamwork: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why the value of teamwork has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 48,
+      "title": "The Value of Teamwork — What are its major benefits?",
+      "prompt": "Write an essay about the value of teamwork: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why the value of teamwork has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 49,
+      "title": "The Value of Teamwork — What problems may arise?",
+      "prompt": "Write an essay about the value of teamwork: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why the value of teamwork has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 50,
+      "title": "The Value of Teamwork — How can students respond wisely?",
+      "prompt": "Write an essay about the value of teamwork: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why the value of teamwork has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 51,
+      "title": "Smartphones in the Classroom — Should it be encouraged?",
+      "prompt": "Write an essay about smartphones in the classroom: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why smartphones in the classroom has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 52,
+      "title": "Smartphones in the Classroom — What are its major benefits?",
+      "prompt": "Write an essay about smartphones in the classroom: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why smartphones in the classroom has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 53,
+      "title": "Smartphones in the Classroom — What problems may arise?",
+      "prompt": "Write an essay about smartphones in the classroom: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why smartphones in the classroom has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 54,
+      "title": "Smartphones in the Classroom — How can students respond wisely?",
+      "prompt": "Write an essay about smartphones in the classroom: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why smartphones in the classroom has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 55,
+      "title": "Traditional Culture and Modern Youth — Should it be encouraged?",
+      "prompt": "Write an essay about traditional culture and modern youth: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why traditional culture and modern youth has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 56,
+      "title": "Traditional Culture and Modern Youth — What are its major benefits?",
+      "prompt": "Write an essay about traditional culture and modern youth: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why traditional culture and modern youth has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 57,
+      "title": "Traditional Culture and Modern Youth — What problems may arise?",
+      "prompt": "Write an essay about traditional culture and modern youth: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why traditional culture and modern youth has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 58,
+      "title": "Traditional Culture and Modern Youth — How can students respond wisely?",
+      "prompt": "Write an essay about traditional culture and modern youth: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why traditional culture and modern youth has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 59,
+      "title": "Community Service Experience — Should it be encouraged?",
+      "prompt": "Write an essay about community service experience: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why community service experience has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 60,
+      "title": "Community Service Experience — What are its major benefits?",
+      "prompt": "Write an essay about community service experience: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why community service experience has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 61,
+      "title": "Community Service Experience — What problems may arise?",
+      "prompt": "Write an essay about community service experience: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why community service experience has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 62,
+      "title": "Community Service Experience — How can students respond wisely?",
+      "prompt": "Write an essay about community service experience: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why community service experience has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 63,
+      "title": "Lifelong Learning — Should it be encouraged?",
+      "prompt": "Write an essay about lifelong learning: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why lifelong learning has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 64,
+      "title": "Lifelong Learning — What are its major benefits?",
+      "prompt": "Write an essay about lifelong learning: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why lifelong learning has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 65,
+      "title": "Lifelong Learning — What problems may arise?",
+      "prompt": "Write an essay about lifelong learning: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why lifelong learning has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 66,
+      "title": "Lifelong Learning — How can students respond wisely?",
+      "prompt": "Write an essay about lifelong learning: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why lifelong learning has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 67,
+      "title": "Failure and Personal Development — Should it be encouraged?",
+      "prompt": "Write an essay about failure and personal development: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why failure and personal development has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 68,
+      "title": "Failure and Personal Development — What are its major benefits?",
+      "prompt": "Write an essay about failure and personal development: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why failure and personal development has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 69,
+      "title": "Failure and Personal Development — What problems may arise?",
+      "prompt": "Write an essay about failure and personal development: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why failure and personal development has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 70,
+      "title": "Failure and Personal Development — How can students respond wisely?",
+      "prompt": "Write an essay about failure and personal development: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why failure and personal development has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 71,
+      "title": "University Innovation and Entrepreneurship — Should it be encouraged?",
+      "prompt": "Write an essay about university innovation and entrepreneurship: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why university innovation and entrepreneurship has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 72,
+      "title": "University Innovation and Entrepreneurship — What are its major benefits?",
+      "prompt": "Write an essay about university innovation and entrepreneurship: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why university innovation and entrepreneurship has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 73,
+      "title": "University Innovation and Entrepreneurship — What problems may arise?",
+      "prompt": "Write an essay about university innovation and entrepreneurship: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why university innovation and entrepreneurship has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 74,
+      "title": "University Innovation and Entrepreneurship — How can students respond wisely?",
+      "prompt": "Write an essay about university innovation and entrepreneurship: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why university innovation and entrepreneurship has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 75,
+      "title": "Travel and Broadening Horizons — Should it be encouraged?",
+      "prompt": "Write an essay about travel and broadening horizons: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why travel and broadening horizons has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 76,
+      "title": "Travel and Broadening Horizons — What are its major benefits?",
+      "prompt": "Write an essay about travel and broadening horizons: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why travel and broadening horizons has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 77,
+      "title": "Travel and Broadening Horizons — What problems may arise?",
+      "prompt": "Write an essay about travel and broadening horizons: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why travel and broadening horizons has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 78,
+      "title": "Travel and Broadening Horizons — How can students respond wisely?",
+      "prompt": "Write an essay about travel and broadening horizons: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why travel and broadening horizons has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 79,
+      "title": "Campus Mental Health — Should it be encouraged?",
+      "prompt": "Write an essay about campus mental health: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why campus mental health has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 80,
+      "title": "Campus Mental Health — What are its major benefits?",
+      "prompt": "Write an essay about campus mental health: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why campus mental health has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 81,
+      "title": "Campus Mental Health — What problems may arise?",
+      "prompt": "Write an essay about campus mental health: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why campus mental health has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 82,
+      "title": "Campus Mental Health — How can students respond wisely?",
+      "prompt": "Write an essay about campus mental health: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why campus mental health has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 83,
+      "title": "Consumer Choices and Sustainability — Should it be encouraged?",
+      "prompt": "Write an essay about consumer choices and sustainability: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why consumer choices and sustainability has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 84,
+      "title": "Consumer Choices and Sustainability — What are its major benefits?",
+      "prompt": "Write an essay about consumer choices and sustainability: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why consumer choices and sustainability has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 85,
+      "title": "Consumer Choices and Sustainability — What problems may arise?",
+      "prompt": "Write an essay about consumer choices and sustainability: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why consumer choices and sustainability has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 86,
+      "title": "Consumer Choices and Sustainability — How can students respond wisely?",
+      "prompt": "Write an essay about consumer choices and sustainability: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why consumer choices and sustainability has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 87,
+      "title": "Data Privacy and Convenience — Should it be encouraged?",
+      "prompt": "Write an essay about data privacy and convenience: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why data privacy and convenience has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 88,
+      "title": "Data Privacy and Convenience — What are its major benefits?",
+      "prompt": "Write an essay about data privacy and convenience: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why data privacy and convenience has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 89,
+      "title": "Data Privacy and Convenience — What problems may arise?",
+      "prompt": "Write an essay about data privacy and convenience: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why data privacy and convenience has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 90,
+      "title": "Data Privacy and Convenience — How can students respond wisely?",
+      "prompt": "Write an essay about data privacy and convenience: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why data privacy and convenience has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 91,
+      "title": "Exercise and Self-discipline — Should it be encouraged?",
+      "prompt": "Write an essay about exercise and self-discipline: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why exercise and self-discipline has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 92,
+      "title": "Exercise and Self-discipline — What are its major benefits?",
+      "prompt": "Write an essay about exercise and self-discipline: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why exercise and self-discipline has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 93,
+      "title": "Exercise and Self-discipline — What problems may arise?",
+      "prompt": "Write an essay about exercise and self-discipline: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why exercise and self-discipline has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 94,
+      "title": "Exercise and Self-discipline — How can students respond wisely?",
+      "prompt": "Write an essay about exercise and self-discipline: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why exercise and self-discipline has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 95,
+      "title": "Rural Development and Youth Participation — Should it be encouraged?",
+      "prompt": "Write an essay about rural development and youth participation: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why rural development and youth participation has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 96,
+      "title": "Rural Development and Youth Participation — What are its major benefits?",
+      "prompt": "Write an essay about rural development and youth participation: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why rural development and youth participation has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 97,
+      "title": "Rural Development and Youth Participation — What problems may arise?",
+      "prompt": "Write an essay about rural development and youth participation: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why rural development and youth participation has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 98,
+      "title": "Rural Development and Youth Participation — How can students respond wisely?",
+      "prompt": "Write an essay about rural development and youth participation: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why rural development and youth participation has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 99,
+      "title": "The Importance of Critical Thinking — Should it be encouraged?",
+      "prompt": "Write an essay about the importance of critical thinking: introduce the issue, present two sides, and state your view.",
+      "outline": "Introduction: briefly explain why the importance of critical thinking has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 100,
+      "title": "The Importance of Critical Thinking — What are its major benefits?",
+      "prompt": "Write an essay about the importance of critical thinking: explain two benefits and provide one concrete example.",
+      "outline": "Introduction: briefly explain why the importance of critical thinking has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 101,
+      "title": "The Importance of Critical Thinking — What problems may arise?",
+      "prompt": "Write an essay about the importance of critical thinking: analyze the main problems and suggest practical solutions.",
+      "outline": "Introduction: briefly explain why the importance of critical thinking has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    },
+    {
+      "id": 102,
+      "title": "The Importance of Critical Thinking — How can students respond wisely?",
+      "prompt": "Write an essay about the importance of critical thinking: describe useful strategies for college students.",
+      "outline": "Introduction: briefly explain why the importance of critical thinking has become a common topic. Body 1: address the first key point required by the prompt. Body 2: add another reason, problem, or strategy with one example. Conclusion: restate your opinion and suggest a practical action."
+    }
+  ],
+  "templates": [
+    {
+      "id": 1,
+      "title": "Argumentative Essay",
+      "structure": "Introduction → Reasons → Example → Conclusion",
+      "skeleton": "Nowadays, there is a growing debate about ___.\nSome people believe ___. However, others argue ___.\nFrom my perspective, ___ for the following reasons.\nFirst, ___. Second, ___. For example, ___.\nIn conclusion, ___."
+    },
+    {
+      "id": 2,
+      "title": "Problem-Solution Essay",
+      "structure": "Problem → Causes → Solutions",
+      "skeleton": "One serious issue today is ___.\nThis problem is mainly caused by ___.\nTo address it, we should ___. In addition, ___.\nOnly through these measures can we ___."
+    },
+    {
+      "id": 3,
+      "title": "Cause-and-Effect Essay",
+      "structure": "Background → Causes/Effects → Response → Conclusion",
+      "skeleton": "In recent years, ___ has attracted growing attention.\nThere are several reasons or effects worth noting. To begin with, ___. Moreover, ___.\nThis situation influences individuals and society in different ways. Therefore, it is necessary to ___.\nIn my view, only when we take practical action can we ___."
+    }
+  ],
+  "highScorePhrases": [
+    {
+      "phrase": "It is universally acknowledged that ...",
+      "cn": "众所周知……",
+      "usage": "开头引入"
+    },
+    {
+      "phrase": "From my perspective, ...",
+      "cn": "在我看来……",
+      "usage": "表达观点"
+    },
+    {
+      "phrase": "A case in point is ...",
+      "cn": "一个典型例子是……",
+      "usage": "举例"
+    },
+    {
+      "phrase": "On the one hand ... on the other hand ...",
+      "cn": "一方面……另一方面……",
+      "usage": "对比"
+    },
+    {
+      "phrase": "In light of the above discussion, ...",
+      "cn": "基于以上讨论……",
+      "usage": "结尾总结"
+    },
+    {
+      "phrase": "There is no denying that ...",
+      "cn": "不可否认……",
+      "usage": "引出普遍观点"
+    },
+    {
+      "phrase": "The reasons are not difficult to identify.",
+      "cn": "其原因并不难理解。",
+      "usage": "分析原因"
+    },
+    {
+      "phrase": "What deserves special mention is that ...",
+      "cn": "尤其值得一提的是……",
+      "usage": "强调重点"
+    },
+    {
+      "phrase": "This issue should be viewed in a rational manner.",
+      "cn": "这一问题应当理性看待。",
+      "usage": "客观分析"
+    },
+    {
+      "phrase": "It is far from enough to merely ...",
+      "cn": "仅仅……是远远不够的。",
+      "usage": "提出不足"
+    },
+    {
+      "phrase": "A more practical approach would be to ...",
+      "cn": "更务实的做法是……",
+      "usage": "提出建议"
+    },
+    {
+      "phrase": "The immediate benefit is that ...",
+      "cn": "直接好处在于……",
+      "usage": "说明影响"
+    },
+    {
+      "phrase": "In the long run, ...",
+      "cn": "从长远来看……",
+      "usage": "长远分析"
+    },
+    {
+      "phrase": "This does not mean that ...",
+      "cn": "这并不意味着……",
+      "usage": "转折澄清"
+    },
+    {
+      "phrase": "The key lies in ...",
+      "cn": "关键在于……",
+      "usage": "概括核心"
+    },
+    {
+      "phrase": "It is essential for us to strike a balance between ... and ...",
+      "cn": "我们必须在……与……之间取得平衡。",
+      "usage": "平衡表达"
+    },
+    {
+      "phrase": "Another point worth noting is that ...",
+      "cn": "另一个值得注意的点是……",
+      "usage": "补充论点"
+    },
+    {
+      "phrase": "Only in this way can we ...",
+      "cn": "只有这样我们才能……",
+      "usage": "结尾升华"
+    },
+    {
+      "phrase": "This phenomenon has both positive and negative implications.",
+      "cn": "这一现象既有积极影响，也有消极影响。",
+      "usage": "双面分析"
+    },
+    {
+      "phrase": "My personal view is that ...",
+      "cn": "我的个人看法是……",
+      "usage": "表达立场"
+    }
+  ],
+  "grammarRules": [
+    {
+      "rule": "句首不要重复小写 i",
+      "pattern": "\\bi\\b",
+      "flags": "g",
+      "tip": "注意第一人称 I 应大写。"
+    },
+    {
+      "rule": "避免连续标点",
+      "pattern": "[!?]{2,}",
+      "flags": "g",
+      "tip": "连续标点会降低正式写作质量。"
+    },
+    {
+      "rule": "避免多余空格",
+      "pattern": "\\s{2,}",
+      "flags": "g",
+      "tip": "建议统一为单空格。"
+    }
+  ],
+  "vocabUpgrades": [
+    {
+      "basic": "important",
+      "advanced": [
+        "crucial",
+        "significant",
+        "vital"
+      ]
+    },
+    {
+      "basic": "good",
+      "advanced": [
+        "beneficial",
+        "favorable",
+        "constructive"
+      ]
+    },
+    {
+      "basic": "bad",
+      "advanced": [
+        "detrimental",
+        "adverse",
+        "harmful"
+      ]
+    },
+    {
+      "basic": "many",
+      "advanced": [
+        "numerous",
+        "a considerable number of"
+      ]
+    }
+  ]
+}

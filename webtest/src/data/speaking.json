@@ -1,0 +1,1423 @@
+[
+  {
+    "id": 1,
+    "type": "qa",
+    "prompt": "Do you prefer studying alone or in a group? Why?",
+    "tips": "state preference, give two reasons, provide one example",
+    "sampleAnswer": "I prefer studying alone because I can focus better and adjust my pace. For example, when preparing for exams, I can spend more time on weak points."
+  },
+  {
+    "id": 2,
+    "type": "qa",
+    "prompt": "How has technology changed communication?",
+    "tips": "mention both benefits and drawbacks",
+    "sampleAnswer": "Technology allows instant communication across long distances, but excessive screen time may reduce deep face-to-face conversations."
+  },
+  {
+    "id": 3,
+    "type": "presentation",
+    "prompt": "Describe one skill needed in modern workplaces.",
+    "tips": "introduction, importance, development methods",
+    "sampleAnswer": "Critical thinking is essential because it helps people analyze information and solve complex problems efficiently."
+  },
+  {
+    "id": 4,
+    "type": "qa",
+    "prompt": "How do you manage your time when you have several tasks to finish?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think making a clear priority list helps me stay calm, and breaking big tasks into smaller steps keeps work realistic. For instance, when I prepare for exams, I divide review into short blocks instead of studying everything at once."
+  },
+  {
+    "id": 5,
+    "type": "qa",
+    "prompt": "How do you manage your time when you have several tasks to finish?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because making a clear priority list helps me stay calm and breaking big tasks into smaller steps keeps work realistic. For example, when I prepare for exams, I divide review into short blocks instead of studying everything at once."
+  },
+  {
+    "id": 6,
+    "type": "qa",
+    "prompt": "How do you manage your time when you have several tasks to finish?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, making a clear priority list helps me stay calm. At the same time, breaking big tasks into smaller steps keeps work realistic. For example, when I prepare for exams, I divide review into short blocks instead of studying everything at once."
+  },
+  {
+    "id": 7,
+    "type": "qa",
+    "prompt": "How do you manage your time when you have several tasks to finish?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "making a clear priority list helps me stay calm, but people should also remember that breaking big tasks into smaller steps keeps work realistic. A typical case is that when I prepare for exams, I divide review into short blocks instead of studying everything at once."
+  },
+  {
+    "id": 8,
+    "type": "qa",
+    "prompt": "Do you prefer reading paper books or e-books? Why?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think paper books help me focus better, and e-books are more convenient when I travel. For instance, I read printed textbooks carefully but use my phone for short articles on the bus."
+  },
+  {
+    "id": 9,
+    "type": "qa",
+    "prompt": "Do you prefer reading paper books or e-books? Why?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because paper books help me focus better and e-books are more convenient when I travel. For example, I read printed textbooks carefully but use my phone for short articles on the bus."
+  },
+  {
+    "id": 10,
+    "type": "qa",
+    "prompt": "Do you prefer reading paper books or e-books? Why?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, paper books help me focus better. At the same time, e-books are more convenient when I travel. For example, I read printed textbooks carefully but use my phone for short articles on the bus."
+  },
+  {
+    "id": 11,
+    "type": "qa",
+    "prompt": "Do you prefer reading paper books or e-books? Why?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "paper books help me focus better, but people should also remember that e-books are more convenient when I travel. A typical case is that I read printed textbooks carefully but use my phone for short articles on the bus."
+  },
+  {
+    "id": 12,
+    "type": "qa",
+    "prompt": "What kind of exercise do you think is easiest to keep as a habit?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think walking is the easiest habit to maintain, and it requires almost no equipment or money. For instance, I can still go for a twenty-minute walk even on a busy day."
+  },
+  {
+    "id": 13,
+    "type": "qa",
+    "prompt": "What kind of exercise do you think is easiest to keep as a habit?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because walking is the easiest habit to maintain and it requires almost no equipment or money. For example, I can still go for a twenty-minute walk even on a busy day."
+  },
+  {
+    "id": 14,
+    "type": "qa",
+    "prompt": "What kind of exercise do you think is easiest to keep as a habit?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, walking is the easiest habit to maintain. At the same time, it requires almost no equipment or money. For example, I can still go for a twenty-minute walk even on a busy day."
+  },
+  {
+    "id": 15,
+    "type": "qa",
+    "prompt": "What kind of exercise do you think is easiest to keep as a habit?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "walking is the easiest habit to maintain, but people should also remember that it requires almost no equipment or money. A typical case is that I can still go for a twenty-minute walk even on a busy day."
+  },
+  {
+    "id": 16,
+    "type": "qa",
+    "prompt": "What qualities do you value most in a close friend?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think honesty is essential in friendship, and reliability matters when difficulties appear. For instance, a real friend gives direct advice instead of only saying comforting words."
+  },
+  {
+    "id": 17,
+    "type": "qa",
+    "prompt": "What qualities do you value most in a close friend?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because honesty is essential in friendship and reliability matters when difficulties appear. For example, a real friend gives direct advice instead of only saying comforting words."
+  },
+  {
+    "id": 18,
+    "type": "qa",
+    "prompt": "What qualities do you value most in a close friend?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, honesty is essential in friendship. At the same time, reliability matters when difficulties appear. For example, a real friend gives direct advice instead of only saying comforting words."
+  },
+  {
+    "id": 19,
+    "type": "qa",
+    "prompt": "What qualities do you value most in a close friend?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "honesty is essential in friendship, but people should also remember that reliability matters when difficulties appear. A typical case is that a real friend gives direct advice instead of only saying comforting words."
+  },
+  {
+    "id": 20,
+    "type": "qa",
+    "prompt": "What do you usually learn from traveling to a new place?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think travel broadens my understanding of different lifestyles, and it also teaches me to adapt quickly. For instance, after visiting another city, I often notice how local transport and food culture shape daily life."
+  },
+  {
+    "id": 21,
+    "type": "qa",
+    "prompt": "What do you usually learn from traveling to a new place?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because travel broadens my understanding of different lifestyles and it also teaches me to adapt quickly. For example, after visiting another city, I often notice how local transport and food culture shape daily life."
+  },
+  {
+    "id": 22,
+    "type": "qa",
+    "prompt": "What do you usually learn from traveling to a new place?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, travel broadens my understanding of different lifestyles. At the same time, it also teaches me to adapt quickly. For example, after visiting another city, I often notice how local transport and food culture shape daily life."
+  },
+  {
+    "id": 23,
+    "type": "qa",
+    "prompt": "What do you usually learn from traveling to a new place?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "travel broadens my understanding of different lifestyles, but people should also remember that it also teaches me to adapt quickly. A typical case is that after visiting another city, I often notice how local transport and food culture shape daily life."
+  },
+  {
+    "id": 24,
+    "type": "qa",
+    "prompt": "How does music influence your mood or study efficiency?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think music can improve my mood, and the right type of music helps me concentrate. For instance, I often listen to light instrumental music when doing repetitive tasks."
+  },
+  {
+    "id": 25,
+    "type": "qa",
+    "prompt": "How does music influence your mood or study efficiency?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because music can improve my mood and the right type of music helps me concentrate. For example, I often listen to light instrumental music when doing repetitive tasks."
+  },
+  {
+    "id": 26,
+    "type": "qa",
+    "prompt": "How does music influence your mood or study efficiency?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, music can improve my mood. At the same time, the right type of music helps me concentrate. For example, I often listen to light instrumental music when doing repetitive tasks."
+  },
+  {
+    "id": 27,
+    "type": "qa",
+    "prompt": "How does music influence your mood or study efficiency?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "music can improve my mood, but people should also remember that the right type of music helps me concentrate. A typical case is that I often listen to light instrumental music when doing repetitive tasks."
+  },
+  {
+    "id": 28,
+    "type": "qa",
+    "prompt": "What is one technology tool you cannot easily live without?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think a smartphone is hard to replace in daily life, and it combines communication, navigation, and study tools. For instance, I use one device to check schedules, read notes, and contact classmates."
+  },
+  {
+    "id": 29,
+    "type": "qa",
+    "prompt": "What is one technology tool you cannot easily live without?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because a smartphone is hard to replace in daily life and it combines communication, navigation, and study tools. For example, I use one device to check schedules, read notes, and contact classmates."
+  },
+  {
+    "id": 30,
+    "type": "qa",
+    "prompt": "What is one technology tool you cannot easily live without?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, a smartphone is hard to replace in daily life. At the same time, it combines communication, navigation, and study tools. For example, I use one device to check schedules, read notes, and contact classmates."
+  },
+  {
+    "id": 31,
+    "type": "qa",
+    "prompt": "What is one technology tool you cannot easily live without?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "a smartphone is hard to replace in daily life, but people should also remember that it combines communication, navigation, and study tools. A typical case is that I use one device to check schedules, read notes, and contact classmates."
+  },
+  {
+    "id": 32,
+    "type": "qa",
+    "prompt": "Do you prefer cooking by yourself or eating out? Why?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think cooking by myself is usually healthier, and eating out saves time when my schedule is tight. For instance, during busy weeks I may order food, but on weekends I prefer cooking simple meals."
+  },
+  {
+    "id": 33,
+    "type": "qa",
+    "prompt": "Do you prefer cooking by yourself or eating out? Why?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because cooking by myself is usually healthier and eating out saves time when my schedule is tight. For example, during busy weeks I may order food, but on weekends I prefer cooking simple meals."
+  },
+  {
+    "id": 34,
+    "type": "qa",
+    "prompt": "Do you prefer cooking by yourself or eating out? Why?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, cooking by myself is usually healthier. At the same time, eating out saves time when my schedule is tight. For example, during busy weeks I may order food, but on weekends I prefer cooking simple meals."
+  },
+  {
+    "id": 35,
+    "type": "qa",
+    "prompt": "Do you prefer cooking by yourself or eating out? Why?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "cooking by myself is usually healthier, but people should also remember that eating out saves time when my schedule is tight. A typical case is that during busy weeks I may order food, but on weekends I prefer cooking simple meals."
+  },
+  {
+    "id": 36,
+    "type": "qa",
+    "prompt": "What part of campus life do you enjoy most?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think the most enjoyable part of campus life is meeting people with different interests, and clubs and courses create many chances to learn beyond textbooks. For instance, I once joined an activity that introduced me to a field I had never considered before."
+  },
+  {
+    "id": 37,
+    "type": "qa",
+    "prompt": "What part of campus life do you enjoy most?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because the most enjoyable part of campus life is meeting people with different interests and clubs and courses create many chances to learn beyond textbooks. For example, I once joined an activity that introduced me to a field I had never considered before."
+  },
+  {
+    "id": 38,
+    "type": "qa",
+    "prompt": "What part of campus life do you enjoy most?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, the most enjoyable part of campus life is meeting people with different interests. At the same time, clubs and courses create many chances to learn beyond textbooks. For example, I once joined an activity that introduced me to a field I had never considered before."
+  },
+  {
+    "id": 39,
+    "type": "qa",
+    "prompt": "What part of campus life do you enjoy most?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "the most enjoyable part of campus life is meeting people with different interests, but people should also remember that clubs and courses create many chances to learn beyond textbooks. A typical case is that I once joined an activity that introduced me to a field I had never considered before."
+  },
+  {
+    "id": 40,
+    "type": "qa",
+    "prompt": "What matters more in a job, income or personal growth?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think personal growth matters more in the long run, and income is important, but learning opportunities shape future choices. For instance, an entry-level job with training may be better than a higher-paying job with no development."
+  },
+  {
+    "id": 41,
+    "type": "qa",
+    "prompt": "What matters more in a job, income or personal growth?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because personal growth matters more in the long run and income is important, but learning opportunities shape future choices. For example, an entry-level job with training may be better than a higher-paying job with no development."
+  },
+  {
+    "id": 42,
+    "type": "qa",
+    "prompt": "What matters more in a job, income or personal growth?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, personal growth matters more in the long run. At the same time, income is important, but learning opportunities shape future choices. For example, an entry-level job with training may be better than a higher-paying job with no development."
+  },
+  {
+    "id": 43,
+    "type": "qa",
+    "prompt": "What matters more in a job, income or personal growth?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "personal growth matters more in the long run, but people should also remember that income is important, but learning opportunities shape future choices. A typical case is that an entry-level job with training may be better than a higher-paying job with no development."
+  },
+  {
+    "id": 44,
+    "type": "qa",
+    "prompt": "What is one simple habit people can adopt to protect the environment?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think using reusable items is a simple but effective habit, and small daily actions become meaningful when many people do them. For instance, bringing a water bottle and refusing unnecessary plastic bags is easy for most students."
+  },
+  {
+    "id": 45,
+    "type": "qa",
+    "prompt": "What is one simple habit people can adopt to protect the environment?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because using reusable items is a simple but effective habit and small daily actions become meaningful when many people do them. For example, bringing a water bottle and refusing unnecessary plastic bags is easy for most students."
+  },
+  {
+    "id": 46,
+    "type": "qa",
+    "prompt": "What is one simple habit people can adopt to protect the environment?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, using reusable items is a simple but effective habit. At the same time, small daily actions become meaningful when many people do them. For example, bringing a water bottle and refusing unnecessary plastic bags is easy for most students."
+  },
+  {
+    "id": 47,
+    "type": "qa",
+    "prompt": "What is one simple habit people can adopt to protect the environment?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "using reusable items is a simple but effective habit, but people should also remember that small daily actions become meaningful when many people do them. A typical case is that bringing a water bottle and refusing unnecessary plastic bags is easy for most students."
+  },
+  {
+    "id": 48,
+    "type": "qa",
+    "prompt": "What do you do when you lose motivation during study?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think I usually lower the task threshold first, and starting with one small step helps motivation return. For instance, when I feel tired, I review only five words or one short paragraph instead of forcing a long session."
+  },
+  {
+    "id": 49,
+    "type": "qa",
+    "prompt": "What do you do when you lose motivation during study?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because I usually lower the task threshold first and starting with one small step helps motivation return. For example, when I feel tired, I review only five words or one short paragraph instead of forcing a long session."
+  },
+  {
+    "id": 50,
+    "type": "qa",
+    "prompt": "What do you do when you lose motivation during study?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, I usually lower the task threshold first. At the same time, starting with one small step helps motivation return. For example, when I feel tired, I review only five words or one short paragraph instead of forcing a long session."
+  },
+  {
+    "id": 51,
+    "type": "qa",
+    "prompt": "What do you do when you lose motivation during study?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "I usually lower the task threshold first, but people should also remember that starting with one small step helps motivation return. A typical case is that when I feel tired, I review only five words or one short paragraph instead of forcing a long session."
+  },
+  {
+    "id": 52,
+    "type": "qa",
+    "prompt": "Do you think face-to-face communication is still more effective than online communication?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think face-to-face communication is still more effective for complex topics, and online tools are useful for speed but not always for depth. For instance, a difficult misunderstanding is often solved faster in person than through long messages."
+  },
+  {
+    "id": 53,
+    "type": "qa",
+    "prompt": "Do you think face-to-face communication is still more effective than online communication?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because face-to-face communication is still more effective for complex topics and online tools are useful for speed but not always for depth. For example, a difficult misunderstanding is often solved faster in person than through long messages."
+  },
+  {
+    "id": 54,
+    "type": "qa",
+    "prompt": "Do you think face-to-face communication is still more effective than online communication?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, face-to-face communication is still more effective for complex topics. At the same time, online tools are useful for speed but not always for depth. For example, a difficult misunderstanding is often solved faster in person than through long messages."
+  },
+  {
+    "id": 55,
+    "type": "qa",
+    "prompt": "Do you think face-to-face communication is still more effective than online communication?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "face-to-face communication is still more effective for complex topics, but people should also remember that online tools are useful for speed but not always for depth. A typical case is that a difficult misunderstanding is often solved faster in person than through long messages."
+  },
+  {
+    "id": 56,
+    "type": "qa",
+    "prompt": "How should young people judge information they see online?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think young people should verify sources before sharing content, and emotional headlines should not replace evidence. For instance, I try to compare at least two reliable reports before accepting a controversial claim."
+  },
+  {
+    "id": 57,
+    "type": "qa",
+    "prompt": "How should young people judge information they see online?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because young people should verify sources before sharing content and emotional headlines should not replace evidence. For example, I try to compare at least two reliable reports before accepting a controversial claim."
+  },
+  {
+    "id": 58,
+    "type": "qa",
+    "prompt": "How should young people judge information they see online?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, young people should verify sources before sharing content. At the same time, emotional headlines should not replace evidence. For example, I try to compare at least two reliable reports before accepting a controversial claim."
+  },
+  {
+    "id": 59,
+    "type": "qa",
+    "prompt": "How should young people judge information they see online?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "young people should verify sources before sharing content, but people should also remember that emotional headlines should not replace evidence. A typical case is that I try to compare at least two reliable reports before accepting a controversial claim."
+  },
+  {
+    "id": 60,
+    "type": "qa",
+    "prompt": "How do you usually deal with failure or disappointment?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think failure should be treated as feedback, and people improve faster when they analyze what went wrong. For instance, after a poor test result, I look for weak question types instead of only blaming myself."
+  },
+  {
+    "id": 61,
+    "type": "qa",
+    "prompt": "How do you usually deal with failure or disappointment?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because failure should be treated as feedback and people improve faster when they analyze what went wrong. For example, after a poor test result, I look for weak question types instead of only blaming myself."
+  },
+  {
+    "id": 62,
+    "type": "qa",
+    "prompt": "How do you usually deal with failure or disappointment?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, failure should be treated as feedback. At the same time, people improve faster when they analyze what went wrong. For example, after a poor test result, I look for weak question types instead of only blaming myself."
+  },
+  {
+    "id": 63,
+    "type": "qa",
+    "prompt": "How do you usually deal with failure or disappointment?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "failure should be treated as feedback, but people should also remember that people improve faster when they analyze what went wrong. A typical case is that after a poor test result, I look for weak question types instead of only blaming myself."
+  },
+  {
+    "id": 64,
+    "type": "qa",
+    "prompt": "How has your family influenced your way of thinking?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think family shapes values from an early age, and daily habits at home influence how people judge responsibility and effort. For instance, for example, children who see careful planning at home often become more organized."
+  },
+  {
+    "id": 65,
+    "type": "qa",
+    "prompt": "How has your family influenced your way of thinking?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because family shapes values from an early age and daily habits at home influence how people judge responsibility and effort. For example, for example, children who see careful planning at home often become more organized."
+  },
+  {
+    "id": 66,
+    "type": "qa",
+    "prompt": "How has your family influenced your way of thinking?",
+    "tips": "answer personally, stay concrete, avoid very general claims",
+    "sampleAnswer": "From my experience, family shapes values from an early age. At the same time, daily habits at home influence how people judge responsibility and effort. For example, for example, children who see careful planning at home often become more organized."
+  },
+  {
+    "id": 67,
+    "type": "qa",
+    "prompt": "How has your family influenced your way of thinking?",
+    "tips": "mention both benefits and limits, then give an example",
+    "sampleAnswer": "family shapes values from an early age, but people should also remember that daily habits at home influence how people judge responsibility and effort. A typical case is that for example, children who see careful planning at home often become more organized."
+  },
+  {
+    "id": 68,
+    "type": "qa",
+    "prompt": "Why do many students fail to get enough sleep?",
+    "tips": "state your view, give two reasons, add one example",
+    "sampleAnswer": "I think many students sleep too little because of late-night screen use, and poor planning during the day pushes work into the night. For instance, some people intend to rest early but keep scrolling on their phones for another hour."
+  },
+  {
+    "id": 69,
+    "type": "qa",
+    "prompt": "Why do many students fail to get enough sleep?",
+    "tips": "compare choices, explain preference, conclude clearly",
+    "sampleAnswer": "Between the two choices, I would choose the one that gives me more long-term value, because many students sleep too little because of late-night screen use and poor planning during the day pushes work into the night. For example, some people intend to rest early but keep scrolling on their phones for another hour."
+  },
+  {
+    "id": 70,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a useful study habit and explain what it is, why it works, and how to build it.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a useful study habit. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 71,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a useful study habit and explain what it is, why it works, and how to build it.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a useful study habit is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 72,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a useful study habit and explain what it is, why it works, and how to build it.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 73,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a skill needed in modern workplaces and describe the skill, its importance, and ways to develop it.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a skill needed in modern workplaces. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 74,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a skill needed in modern workplaces and describe the skill, its importance, and ways to develop it.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a skill needed in modern workplaces is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 75,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a skill needed in modern workplaces and describe the skill, its importance, and ways to develop it.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 76,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a campus activity worth recommending and introduce the activity, its value, and who may benefit.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a campus activity worth recommending. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 77,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a campus activity worth recommending and introduce the activity, its value, and who may benefit.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a campus activity worth recommending is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 78,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a campus activity worth recommending and introduce the activity, its value, and who may benefit.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 79,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a social problem that deserves attention and identify the problem, explain its impact, and suggest one solution.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a social problem that deserves attention. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 80,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a social problem that deserves attention and identify the problem, explain its impact, and suggest one solution.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a social problem that deserves attention is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 81,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a social problem that deserves attention and identify the problem, explain its impact, and suggest one solution.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 82,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a city improvement you hope to see and describe the improvement, its benefits, and possible challenges.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a city improvement you hope to see. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 83,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a city improvement you hope to see and describe the improvement, its benefits, and possible challenges.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a city improvement you hope to see is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 84,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a city improvement you hope to see and describe the improvement, its benefits, and possible challenges.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 85,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a book that influenced you and summarize the book, explain its influence, and share one lesson.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a book that influenced you. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 86,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a book that influenced you and summarize the book, explain its influence, and share one lesson.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a book that influenced you is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 87,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a book that influenced you and summarize the book, explain its influence, and share one lesson.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 88,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a healthy routine and describe the routine, why it matters, and how beginners can start.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a healthy routine. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 89,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a healthy routine and describe the routine, why it matters, and how beginners can start.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a healthy routine is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 90,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a healthy routine and describe the routine, why it matters, and how beginners can start.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 91,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a piece of technology used wisely and introduce the tool, discuss benefits and risks, and give advice.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a piece of technology used wisely. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 92,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a piece of technology used wisely and introduce the tool, discuss benefits and risks, and give advice.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a piece of technology used wisely is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 93,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a piece of technology used wisely and introduce the tool, discuss benefits and risks, and give advice.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 94,
+    "type": "presentation",
+    "prompt": "Give a short presentation on an environmental action for students and describe the action, explain its importance, and suggest implementation.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about an environmental action for students. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 95,
+    "type": "presentation",
+    "prompt": "Give a short presentation on an environmental action for students and describe the action, explain its importance, and suggest implementation.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, an environmental action for students is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 96,
+    "type": "presentation",
+    "prompt": "Give a short presentation on an environmental action for students and describe the action, explain its importance, and suggest implementation.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 97,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a teamwork experience and describe the task, what you learned, and how you handled difficulty.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a teamwork experience. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 98,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a teamwork experience and describe the task, what you learned, and how you handled difficulty.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a teamwork experience is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 99,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a teamwork experience and describe the task, what you learned, and how you handled difficulty.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 100,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a tradition worth preserving and explain the tradition, its modern value, and ways to pass it on.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a tradition worth preserving. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 101,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a tradition worth preserving and explain the tradition, its modern value, and ways to pass it on.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a tradition worth preserving is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 102,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a tradition worth preserving and explain the tradition, its modern value, and ways to pass it on.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 103,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a learning challenge you once faced and describe the challenge, your response, and the result.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a learning challenge you once faced. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 104,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a learning challenge you once faced and describe the challenge, your response, and the result.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a learning challenge you once faced is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 105,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a learning challenge you once faced and describe the challenge, your response, and the result.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 106,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a volunteer experience and present the activity, what it changed, and why it mattered.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a volunteer experience. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 107,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a volunteer experience and present the activity, what it changed, and why it mattered.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a volunteer experience is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 108,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a volunteer experience and present the activity, what it changed, and why it mattered.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 109,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a public service that should improve and identify the service, explain current problems, and recommend changes.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a public service that should improve. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 110,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a public service that should improve and identify the service, explain current problems, and recommend changes.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a public service that should improve is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 111,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a public service that should improve and identify the service, explain current problems, and recommend changes.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 112,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a habit that wastes time and describe the habit, its consequences, and how to avoid it.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a habit that wastes time. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 113,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a habit that wastes time and describe the habit, its consequences, and how to avoid it.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a habit that wastes time is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 114,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a habit that wastes time and describe the habit, its consequences, and how to avoid it.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 115,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a future trend in education and describe the trend, its opportunities, and the concerns it raises.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a future trend in education. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 116,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a future trend in education and describe the trend, its opportunities, and the concerns it raises.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a future trend in education is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 117,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a future trend in education and describe the trend, its opportunities, and the concerns it raises.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 118,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a small innovation in daily life and explain the idea, its convenience, and its limitations.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a small innovation in daily life. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 119,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a small innovation in daily life and explain the idea, its convenience, and its limitations.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a small innovation in daily life is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 120,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a small innovation in daily life and explain the idea, its convenience, and its limitations.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 121,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a meaningful conversation and describe the conversation, why it mattered, and what you learned.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a meaningful conversation. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 122,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a meaningful conversation and describe the conversation, why it mattered, and what you learned.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a meaningful conversation is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 123,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a meaningful conversation and describe the conversation, why it mattered, and what you learned.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 124,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a place on campus and describe the place, explain why it is special, and mention one memory.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a place on campus. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 125,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a place on campus and describe the place, explain why it is special, and mention one memory.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a place on campus is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 126,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a place on campus and describe the place, explain why it is special, and mention one memory.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 127,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a model of responsible consumption and define the idea, explain its value, and suggest practice.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a model of responsible consumption. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 128,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a model of responsible consumption and define the idea, explain its value, and suggest practice.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a model of responsible consumption is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 129,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a model of responsible consumption and define the idea, explain its value, and suggest practice.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 130,
+    "type": "presentation",
+    "prompt": "Give a short presentation on an example of resilience and present the example, explain the difficulty, and share the lesson.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about an example of resilience. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 131,
+    "type": "presentation",
+    "prompt": "Give a short presentation on an example of resilience and present the example, explain the difficulty, and share the lesson.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, an example of resilience is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 132,
+    "type": "presentation",
+    "prompt": "Give a short presentation on an example of resilience and present the example, explain the difficulty, and share the lesson.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 133,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a practical way to reduce stress and describe the method, why it helps, and how to keep it.",
+    "tips": "opening, key point 1, key point 2, brief ending",
+    "sampleAnswer": "I would like to talk about a practical way to reduce stress. First, I would explain what it means in a simple way. Then I would show why it matters in real life, especially for students. Finally, I would add one example and end by saying that small practical actions are usually more effective than empty slogans."
+  },
+  {
+    "id": 134,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a practical way to reduce stress and describe the method, why it helps, and how to keep it.",
+    "tips": "define the topic, explain value, offer one example",
+    "sampleAnswer": "To me, a practical way to reduce stress is worth discussing because it affects everyday decisions. I would first define the topic, then explain its value with one clear reason and one real example. I would also mention a possible difficulty, so that the presentation sounds balanced rather than one-sided."
+  },
+  {
+    "id": 135,
+    "type": "presentation",
+    "prompt": "Give a short presentation on a practical way to reduce stress and describe the method, why it helps, and how to keep it.",
+    "tips": "structure clearly, use transitions, end with a takeaway",
+    "sampleAnswer": "If I gave this presentation, I would begin with a familiar situation, then move to the main point and explain why it deserves attention. After that, I would add one useful suggestion or lesson. In the end, I would leave the audience with a simple conclusion they can remember."
+  },
+  {
+    "id": 136,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing choosing a class project topic. Please discuss two possible topics and reach a decision.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 137,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing choosing a class project topic. Please discuss two possible topics and reach a decision.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 138,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing choosing a class project topic. Please discuss two possible topics and reach a decision.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 139,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing choosing a class project topic. Please discuss two possible topics and reach a decision.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 140,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing planning a weekend volunteer activity. Please compare ideas and agree on the most practical plan.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 141,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing planning a weekend volunteer activity. Please compare ideas and agree on the most practical plan.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 142,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing planning a weekend volunteer activity. Please compare ideas and agree on the most practical plan.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 143,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing planning a weekend volunteer activity. Please compare ideas and agree on the most practical plan.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 144,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing deciding how to use a student club budget. Please weigh different needs and make a final choice.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 145,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing deciding how to use a student club budget. Please weigh different needs and make a final choice.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 146,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing deciding how to use a student club budget. Please weigh different needs and make a final choice.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 147,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing deciding how to use a student club budget. Please weigh different needs and make a final choice.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 148,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing improving library study spaces. Please identify the main problem and propose workable changes.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 149,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing improving library study spaces. Please identify the main problem and propose workable changes.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 150,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing improving library study spaces. Please identify the main problem and propose workable changes.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 151,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing improving library study spaces. Please identify the main problem and propose workable changes.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 152,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing organizing a campus sports event. Please divide tasks and solve one likely difficulty.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 153,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing organizing a campus sports event. Please divide tasks and solve one likely difficulty.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 154,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing organizing a campus sports event. Please divide tasks and solve one likely difficulty.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 155,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing organizing a campus sports event. Please divide tasks and solve one likely difficulty.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 156,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing reducing food waste in a dining hall. Please suggest solutions and judge which one is most realistic.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 157,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing reducing food waste in a dining hall. Please suggest solutions and judge which one is most realistic.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 158,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing reducing food waste in a dining hall. Please suggest solutions and judge which one is most realistic.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 159,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing reducing food waste in a dining hall. Please suggest solutions and judge which one is most realistic.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 160,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing designing a freshmen support program. Please compare options and decide what should come first.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 161,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing designing a freshmen support program. Please compare options and decide what should come first.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 162,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing designing a freshmen support program. Please compare options and decide what should come first.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 163,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing designing a freshmen support program. Please compare options and decide what should come first.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 164,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing selecting a speaker for a student forum. Please discuss criteria and agree on a recommendation.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 165,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing selecting a speaker for a student forum. Please discuss criteria and agree on a recommendation.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 166,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing selecting a speaker for a student forum. Please discuss criteria and agree on a recommendation.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 167,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing selecting a speaker for a student forum. Please discuss criteria and agree on a recommendation.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 168,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing planning a short study trip. Please choose a destination, schedule, and budget priority.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 169,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing planning a short study trip. Please choose a destination, schedule, and budget priority.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 170,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing planning a short study trip. Please choose a destination, schedule, and budget priority.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 171,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing planning a short study trip. Please choose a destination, schedule, and budget priority.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 172,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing responding to heavy screen use among students. Please discuss causes and agree on one useful action.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 173,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing responding to heavy screen use among students. Please discuss causes and agree on one useful action.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 174,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing responding to heavy screen use among students. Please discuss causes and agree on one useful action.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 175,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing responding to heavy screen use among students. Please discuss causes and agree on one useful action.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 176,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing improving recycling on campus. Please compare methods and decide how to encourage participation.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 177,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing improving recycling on campus. Please compare methods and decide how to encourage participation.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 178,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing improving recycling on campus. Please compare methods and decide how to encourage participation.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 179,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing improving recycling on campus. Please compare methods and decide how to encourage participation.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 180,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing starting a small campus garden. Please identify resources, risks, and first steps.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 181,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing starting a small campus garden. Please identify resources, risks, and first steps.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 182,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing starting a small campus garden. Please identify resources, risks, and first steps.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 183,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing starting a small campus garden. Please identify resources, risks, and first steps.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 184,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing preparing a public campaign about sleep. Please discuss the message, audience, and best communication channel.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 185,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing preparing a public campaign about sleep. Please discuss the message, audience, and best communication channel.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 186,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing preparing a public campaign about sleep. Please discuss the message, audience, and best communication channel.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 187,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing preparing a public campaign about sleep. Please discuss the message, audience, and best communication channel.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 188,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing helping classmates adapt to AI tools. Please compare training ideas and reach a shared conclusion.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 189,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing helping classmates adapt to AI tools. Please compare training ideas and reach a shared conclusion.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 190,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing helping classmates adapt to AI tools. Please compare training ideas and reach a shared conclusion.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 191,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing helping classmates adapt to AI tools. Please compare training ideas and reach a shared conclusion.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 192,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing making a dorm life agreement. Please discuss rules and agree on the most important one.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 193,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing making a dorm life agreement. Please discuss rules and agree on the most important one.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 194,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing making a dorm life agreement. Please discuss rules and agree on the most important one.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 195,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing making a dorm life agreement. Please discuss rules and agree on the most important one.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 196,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing choosing between online and offline club meetings. Please compare both forms and make a balanced plan.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 197,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing choosing between online and offline club meetings. Please compare both forms and make a balanced plan.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 198,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing choosing between online and offline club meetings. Please compare both forms and make a balanced plan.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 199,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing choosing between online and offline club meetings. Please compare both forms and make a balanced plan.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  },
+  {
+    "id": 200,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing promoting a reading challenge. Please discuss incentives and decide what will motivate students most.",
+    "tips": "offer one idea first, react to your partner, then move toward a decision",
+    "sampleAnswer": "If I were in this discussion, I would first suggest one practical option and explain why it fits student needs. Then I would listen to my partner's idea, compare the two, and look for a solution that is both affordable and easy to carry out."
+  },
+  {
+    "id": 201,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing promoting a reading challenge. Please discuss incentives and decide what will motivate students most.",
+    "tips": "compare at least two options and explain why one is more realistic",
+    "sampleAnswer": "I would compare at least two possible plans instead of defending only one idea. After weighing cost, time, and likely participation, I would support the option that seems most realistic, even if it is not the most ambitious."
+  },
+  {
+    "id": 202,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing promoting a reading challenge. Please discuss incentives and decide what will motivate students most.",
+    "tips": "show agreement or disagreement politely and give a reason",
+    "sampleAnswer": "In an interaction task, I would try to respond directly to my partner's opinion. I might agree with the goal but question the method, then give one reason and one alternative. That usually makes the conversation clearer and more cooperative."
+  },
+  {
+    "id": 203,
+    "type": "interaction",
+    "prompt": "You and your partner are discussing promoting a reading challenge. Please discuss incentives and decide what will motivate students most.",
+    "tips": "summarize the discussion and help reach a final conclusion",
+    "sampleAnswer": "Toward the end, I would summarize what we have discussed and push the conversation toward a decision. A good interaction answer should not stop at listing ideas; it should show how the speakers finally reach common ground."
+  }
+]

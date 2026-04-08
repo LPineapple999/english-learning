@@ -1,0 +1,47 @@
+﻿{
+  "vocab_item": {
+    "id": 1001,
+    "word": "example",
+    "phonetic": "/ɪɡˈzɑːmpl/",
+    "pos": "n.",
+    "meaning": "例子",
+    "root": "ex + ample",
+    "example": "This is an example sentence.",
+    "exam": "CET-6",
+    "category": "core",
+    "difficulty": 2
+  },
+  "reading_item": {
+    "id": 1,
+    "title": "Sample Reading",
+    "type": "careful",
+    "difficulty": 3,
+    "topic": "教育",
+    "passage": "Your passage here.",
+    "questions": [
+      {
+        "id": "r1q1",
+        "q": "Your question",
+        "options": ["A. ...", "B. ...", "C. ...", "D. ..."],
+        "answer": "A",
+        "explanation": "Why A is correct"
+      }
+    ]
+  },
+  "listening_item": {
+    "id": 1,
+    "title": "Sample Listening",
+    "type": "news",
+    "difficulty": 3,
+    "script": "Transcript here.",
+    "questions": [
+      {
+        "id": "l1q1",
+        "q": "Your question",
+        "options": ["A. ...", "B. ...", "C. ...", "D. ..."],
+        "answer": "B",
+        "explanation": "Reason"
+      }
+    ]
+  }
+}
